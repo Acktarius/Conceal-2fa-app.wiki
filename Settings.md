@@ -2,7 +2,7 @@
 
 The Settings page lets you configure all aspects of the app.
 
-![Settings](../Conceal-2fa-app/fastlane/metadata/android/en-US/images/phoneScreenshots/settings.png)
+![Settings](https://github.com/Acktarius/Conceal-2fa-app/fastlane/metadata/android/en-US/images/phoneScreenshots/settings.png)
 
 ## Theme
 
