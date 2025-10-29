@@ -42,7 +42,7 @@ Conceal Authenticator is a secure 2FA (Two-Factor Authentication) app that lever
 
 The app is organized in three main sections, just like the navigation menu:
 
-- **[Authenticator](Authenticator.md)** - View, add, and manage your 2FA codes
+- **[Authenticator](https://github.com/Acktarius/Conceal-2fa-app/wiki/Authenticator)** - View, add, and manage your 2FA codes
 - **[Wallet](Wallet.md)** - Manage your CCX balance and transactions
 - **[Settings](Settings.md)** - Configure themes, security, blockchain sync, and more
 
