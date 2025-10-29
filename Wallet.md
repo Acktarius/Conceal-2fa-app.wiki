@@ -2,7 +2,7 @@
 
 The Wallet page manages your Conceal Network (CCX) balance and transactions.
 
-![Wallet Send](https://github.com/Acktarius/Conceal-2fa-app/raw/main/fastlane/metadata/android/en-US/images/phoneScreenshots/wallet.png)
+<img src="https://github.com/Acktarius/Conceal-2fa-app/raw/main/fastlane/metadata/android/en-US/images/phoneScreenshots/wallet.png" alt="Wallet Send" width="50%">
 
 ## Wallet Overview
 

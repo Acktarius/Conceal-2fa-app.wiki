@@ -2,7 +2,7 @@
 
 The Authenticator page is where you view and manage all your 2FA codes.
 
-![Main Menu](https://github.com/Acktarius/Conceal-2fa-app/raw/main/fastlane/metadata/android/en-US/images/phoneScreenshots/main-menu.png)
+<img src="https://github.com/Acktarius/Conceal-2fa-app/raw/main/fastlane/metadata/android/en-US/images/phoneScreenshots/main-menu.png" alt="Main Menu" width="50%">
 
 ## Viewing 2FA Codes
 
