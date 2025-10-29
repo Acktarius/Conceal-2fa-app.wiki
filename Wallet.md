@@ -6,6 +6,8 @@ The Wallet page manages your Conceal Network (CCX) balance and transactions.
 
 ## Wallet Overview
 
+**A Great Way to introduce yourself to Blockchain Technology and Cryptography!** Think of CCX (Conceal Network's currency) simply as digital tokens that power your secure backups - you only need a tiny amount (less than $0.1 worth). It's easy to get started: ask a friend or family member to send you a few CCX, or visit [Conceal Network](https://conceal.network) to learn more about how to obtain CCX and discover the benefits of this privacy-focused blockchain.
+
 ### Total Balance
 - **Main Display**: Shows your total CCX balance
 - **Status**: Sync status indicator
