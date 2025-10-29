@@ -1,5 +1,7 @@
 # Conceal Authenticator
 
+![Conceal Authenticator Icon](https://raw.githubusercontent.com/Acktarius/Conceal-2fa-app/main/assets/icon-orange-192.png)
+
 Welcome to **Conceal Authenticator** - the world's first decentralized 2FA backup solution!
 
 ## What is Conceal Authenticator?
