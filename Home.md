@@ -1,6 +1,9 @@
 # Conceal Authenticator
 
-![Conceal Authenticator Icon](https://raw.githubusercontent.com/Acktarius/Conceal-2fa-app/main/assets/icon-orange-192.png)
+<div style="display: flex; align-items: center; gap: 20px;">
+  <img src="https://raw.githubusercontent.com/Acktarius/Conceal-2fa-app/main/assets/icon-orange-192.png" alt="Conceal Authenticator Icon" style="width: 80px;">
+  <img src="https://github.com/Acktarius/Conceal-2fa-app/raw/main/fastlane/metadata/android/en-US/images/phoneScreenshots/main-menu.png" alt="Main Menu" width="33%">
+</div>
 
 Welcome to **Conceal Authenticator** - the world's first decentralized 2FA backup solution!
 
