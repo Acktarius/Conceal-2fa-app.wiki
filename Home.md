@@ -55,8 +55,6 @@ The app is organized in three main sections, just like the navigation menu:
 - **[Wallet](https://github.com/Acktarius/Conceal-2fa-app/wiki/Wallet)** - Manage your CCX balance and transactions
 - **[Settings](https://github.com/Acktarius/Conceal-2fa-app/wiki/Settings)** - Configure themes, security, blockchain sync, and more
 
-**Need Help?**
-- **[Troubleshooting](https://github.com/Acktarius/Conceal-2fa-app/wiki/Troubleshoot)** - Solutions for common issues
 
 ## Why Blockchain Backup?
 
@@ -78,6 +76,11 @@ Traditional 2FA apps rely on:
 3. **Important**: Write down your 24-word recovery seed phrase and store it securely
 4. Add your first 2FA service by scanning a QR code
 5. Optionally enable blockchain sync to backup your codes automatically
+
+---
+
+**Need Help?**
+- **[Troubleshooting](https://github.com/Acktarius/Conceal-2fa-app/wiki/Troubleshoot)** - Solutions for common issues
 
 ---
 
