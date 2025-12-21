@@ -13,7 +13,7 @@ The Wallet page manages your Conceal Network (CCX) balance and transactions.
 - **You Don't Need Much**: Just enough to fuel the app (0.0111 CCX per key backup)
 
 ### Synchronization status
-- **Status**: *Wallet Synced* or *Synchronizing*[^1]
+- **Status**: *Wallet Synced* or *Synchronizing*<a href="#fn1" id="fnref1"><sup>1</sup></a>
 - **Block**: display the top chunk being synchronize **/** blockchain height
 **Note:** a double tap on this tile will trigger a wallet backup
 
@@ -55,4 +55,4 @@ to view all incoming and outgoing transactions history:
 
 **Next**: Explore [Settings](Settings.md) to configure themes, security, and blockchain options.
 
-[^1]: See [Troubleshoot](Troublesshoot.md) if synchronization stay stuck
+<a id="fn1"></a><sup>1</sup> See [Troubleshoot](Troubleshoot.md) if synchronization stay stuck <a href="#fnref1">↩</a> 
