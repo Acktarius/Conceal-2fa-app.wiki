@@ -10,8 +10,13 @@ The Wallet page manages your Conceal Network (CCX) balance and transactions.
 
 ### Total Balance
 - **Main Display**: Shows your total CCX balance
-- **Status**: Sync status indicator
 - **You Don't Need Much**: Just enough to fuel the app (0.0111 CCX per key backup)
+
+### Synchronization status
+- **Status**: *Wallet Synced* or *Synchronizing*[^1]
+- **Block**: display the top chunk being synchronize **/** blockchain height
+**Note:** a double tap on this tile will trigger a wallet backup
+
 
 ## Receive CCX
 
@@ -36,21 +41,18 @@ Send CCX to friends and family:
 
 ## Transaction History
 
-View all incoming and outgoing transactions:
-- Tap **"Transactions"** to see full history
-- Each transaction shows:
-  - Amount
-  - Date and time
-  - Transaction hash
-  - Status (confirmed/pending)
+to view all incoming and outgoing transactions history:
+- import your wallet in [wallet.conceal.network] (https://wallet.conceal.network)
+
 
 ## Tips
 
 - **Low Balance Warning**: App will notify if balance is too low for backups
 - **Sync Status**: Wait for wallet to sync before sending large amounts
-- **Address Book**: Save frequently used addresses for convenience
+
 
 ---
 
 **Next**: Explore [Settings](Settings.md) to configure themes, security, and blockchain options.
 
+[^1]: See [Troubleshoot](Troublesshoot.md) if synchronization stay stuck
