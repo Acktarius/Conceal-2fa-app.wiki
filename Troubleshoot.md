@@ -21,7 +21,7 @@ If these circumstances arise, try the following solutions:
 3. The app will reconnect and resume syncing
 
 **Solution 2**: Save sync progress and restart:
-1. In **Wallet** page: **Double tap** on the synchronization tile to force backupt of your current progress
+1. In **Wallet** page: **Double tap** on the synchronization tile to force backup of your current progress
 2. Leave the app completely
 3. Reopen the app
 4. Click **OK** to start the sync again
