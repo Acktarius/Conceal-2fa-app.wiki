@@ -42,7 +42,7 @@ Send CCX to friends and family:
 ## Transaction History
 
 to view all incoming and outgoing transactions history:
-- import your wallet in [wallet.conceal.network] (https://wallet.conceal.network)
+- import your wallet in [wallet.conceal.network](https://wallet.conceal.network)
 
 
 ## Tips
