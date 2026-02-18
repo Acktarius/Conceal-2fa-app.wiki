@@ -44,6 +44,17 @@ Send CCX to friends and family:
 to view all incoming and outgoing transactions history:
 - import your wallet in [wallet.conceal.network](https://wallet.conceal.network)
 
+ ## How to get started with Conceal cryptocurrency
+You'll need some CCX coins to use your wallet. There are many ways to obtain CCX:
+1. **Mine with your GPU** by connecting to one of [these mining pools](https://explorer.conceal.network/index.html#pools) 
+2. **Become a guardian** and get rewarded for every transaction going through your node.
+3. **Use online faucet games** *(one claim per address per day)*:
+   * [Privacy Defensor](https://privacydefensor.nodesandbits.tech/)
+   * [CCX Quizz](https://ccx-quiz.nodesandbits.tech/)
+4. **Buy on exchanges:**
+   * [NonKYC](https://nonkyc.io/)
+   * [Nonlogs](https://nonlogs.io/)
+5. **Trade on the** [Conceal marketplace](https://conceal.network/marketplace/)
 
 ## Tips
 
