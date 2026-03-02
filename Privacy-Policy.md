@@ -1,4 +1,4 @@
-# Privacy Policy for Conceal 2FA
+# Privacy Policy for Conceal Authenticator
 
 _Last updated: March 2, 2026_
 
