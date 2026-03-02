@@ -32,10 +32,16 @@ If you have any questions about this policy, you can contact us at:
 
 ---
 
-## Security
+## Security and Encryption
 
-- The App implements encryption and security measures designed to protect your data on your device.  
-- You are responsible for enabling and maintaining device-level security features (such as biometric authentication, strong passwords, and OS updates).
+- The App uses industry‑standard cryptographic libraries and algorithms, including **libsodium**, the **CryptoNote** protocol, and a **ChaCha12** implementation based on published specifications, to protect user data.
+- Encryption is used solely to secure wallet data, private keys, shared keys, backup messages, and related settings, both on the device and when interacting with the Conceal Network blockchain.
+- The App does not implement or use any proprietary, secret, or unpublished encryption algorithms.
+- The App does not provide general‑purpose encryption services or tools for third parties; encryption is only used internally to protect user data.
+- Sensitive information (wallets, keys, configuration data) is stored locally on your device using secure storage mechanisms and is protected by biometric authentication and/or an application password, depending on your settings.
+- Backup messages sent through the Conceal Network blockchain are encrypted before transmission so that only the intended user can access the underlying data.
+- While we implement strong security measures, you are responsible for maintaining the security of your device (including OS updates, strong passwords, and biometric protection) and for safeguarding your recovery information (such as seed phrases and backups).
+
 
 ---
 
